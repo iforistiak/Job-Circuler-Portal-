@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Company Job Portal</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brandRed: '#DC2626',
+                        brandBlue: '#1D4ED8',
+                        brandGreen: '#16A34A',
+                        brandWhite: '#FFFFFF'
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        body {
+            font-family: 'Hind Siliguri', 'Poppins', sans-serif;
+            background-color: #F8FAFC;
+        }
+        .custom-shadow {
+            box-shadow: 0 10px 30px -5px rgba(29, 78, 216, 0.07);
+        }
+    </style>
+</head>
+<body class="text-slate-800 antialiased flex flex-col min-h-screen">
+
+    <div class="h-2 bg-gradient-to-r from-red-600 via-blue-600 to-green-600 w-full"></div>
+
+    <nav class="bg-white border-b border-slate-100 sticky top-0 z-40 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <div class="flex items-center gap-3">
+                    <div class="w-10 h-10 rounded-xl bg-blue-600 flex items-center justify-center shadow-md shadow-blue-600/20">
+                        <i class="fa-solid fa-building-user text-white text-lg"></i>
+                    </div>
+                    <div>
+                        <span class="text-2xl font-bold tracking-tight text-slate-900">কোম্পানি <span class="text-blue-600">জব পোর্টাল</span></span>
+                        <p class="text-[11px] text-slate-400 font-medium tracking-wider -mt-1 uppercase">Official Career Site</p>
+                    </div>
+                </div>
+                <div class="flex items-center gap-6">
+                    <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-semibold bg-green-50 text-green-700 border border-green-200 animate-pulse">
+                        <span class="w-2 h-2 rounded-full bg-green-600"></span> লাইভ সার্কুলার
+                    </span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <header class="bg-gradient-to-br from-slate-900 to-blue-950 text-white pt-16 pb-20 px-4 relative overflow-hidden">
+        <div class="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(220,38,38,0.15),transparent_45%)]"></div>
+        <div class="absolute inset-0 bg-[radial-gradient(circle_at_bottom_left,rgba(22,163,74,0.12),transparent_45%)]"></div>
+        
+        <div class="max-w-4xl mx-auto text-center relative z-10">
+            <h1 class="text-3xl sm:text-5xl font-bold leading-tight">আমাদের দলে যোগ দিন, <br>তৈরি করুন আপনার <span class="text-transparent bg-clip-text bg-gradient-to-r from-green-400 to-blue-400">উজ্জ্বল ভবিষ্যৎ</span></h1>
+            <p class="text-slate-300 mt-4 max-w-xl mx-auto text-sm sm:text-base font-light">বর্তমান সচল থাকা অফিসিয়াল জব সার্কুলারগুলো নিচে দেওয়া হলো। সরাসরি ফ্রন্টএন্ড থেকে নতুন কোনো পোস্ট করার সুযোগ নেই, সব পদসমূহ ব্যাকএন্ড থেকে ভেরিফাইড।</p>
+        </div>
+    </header>
+
+    <main class="flex-grow max-w-5xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-16" id="circulars-section">
+        <div class="flex items-center gap-3 mb-10 pb-4 border-b border-slate-200">
+            <div class="w-1.5 h-7 bg-red-600 rounded-full"></div>
+            <h2 class="text-2xl font-bold text-slate-900">চলতি নিয়োগ বিজ্ঞপ্তি সমূহ</h2>
+        </div>
+
+        <div class="space-y-6">
+            
+            <div class="bg-white border border-slate-200/80 rounded-2xl p-6 transition-all duration-300 hover:border-blue-500/30 hover:shadow-xl custom-shadow group">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                    <div class="space-y-2 flex-1">
+                        <div class="flex items-center gap-2 flex-wrap">
+                            <span class="bg-blue-50 text-blue-700 text-xs font-semibold px-2.5 py-1 rounded-md">আইটি বিভাগ</span>
+                            <span class="bg-green-50 text-green-700 text-xs font-semibold px-2.5 py-1 rounded-md">ফুল-টাইম</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900 cursor-pointer hover:text-blue-600 transition-colors inline-block" 
+                            onclick="openJobDetails('সিনিয়র ওয়েব ডেভেলপার (Laravel & React)', 'আইটি বিভাগ', 'ফুল-টাইম', '৳৫০,০০০ - ৳৬৫,০০০', '১০ জুন, ২০২৬', 'আমাদের ডাইনামিক টিমের জন্য একজন অভিজ্ঞ সিনিয়র ওয়েব ডেভেলপার প্রয়োজন। আপনাকে কোম্পানির ইন্টারনাল প্রোডাক্ট, ডেটাবেজ ম্যানেজমেন্ট এবং ক্লায়েন্ট ড্যাশবোর্ড নিয়ে কাজ করতে হবে। অবশ্যই লারাভেল এবং রিয়্যাক্ট জেএস এ ন্যূনতম ৩ বছরের বাস্তব অভিজ্ঞতা থাকতে হবে।')">
+                            সিনিয়র ওয়েব ডেভেলপার (Laravel & React) <i class="fa-solid fa-arrow-up-right-from-square text-xs ml-1 opacity-0 group-hover:opacity-100 text-blue-600 transition-all"></i>
+                        </h3>
+                        <p class="text-slate-500 text-sm line-clamp-2">আমরা আমাদের ডেভেলপমেন্ট টিম সম্প্রসারণের জন্য দক্ষ এবং অভিজ্ঞ ফুল-স্ট্যাক ডেভেলপার খুঁজছি। ব্যাকএন্ডে সুপাবেজ এবং লারাভেল নিয়ে কাজের অভিজ্ঞতা অতিরিক্ত যোগ্যতা হিসেবে গণ্য হবে।</p>
+                    </div>
+                    <div class="flex sm:flex-col items-start sm:items-end justify-between sm:justify-center border-t sm:border-t-0 pt-4 sm:pt-0 border-slate-100 gap-2">
+                        <div class="text-left sm:text-right">
+                            <p class="text-[11px] text-slate-400">আবেদনের শেষ সময়</p>
+                            <p class="text-sm font-semibold text-red-600"><i class="fa-regular fa-clock mr-1"></i> ১০ জুন, ২০২৬</p>
+                        </div>
+                        <button onclick="openApplyModal('সিনিয়র ওয়েব ডেভেলপার (Laravel & React)')" class="bg-blue-600 hover:bg-blue-700 text-white text-sm font-medium px-5 py-2.5 rounded-xl transition-all shadow-md shadow-blue-600/10">আবেদন করুন</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-white border border-slate-200/80 rounded-2xl p-6 transition-all duration-300 hover:border-blue-500/30 hover:shadow-xl custom-shadow group">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                    <div class="space-y-2 flex-1">
+                        <div class="flex items-center gap-2 flex-wrap">
+                            <span class="bg-purple-50 text-purple-700 text-xs font-semibold px-2.5 py-1 rounded-md">ডিজাইন ও ক্রিয়েটিভ</span>
+                            <span class="bg-green-50 text-green-700 text-xs font-semibold px-2.5 py-1 rounded-md">ফুল-টাইম</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900 cursor-pointer hover:text-blue-600 transition-colors inline-block"
+                            onclick="openJobDetails('ইউআই/ইউএক্স ডিজাইনার (UI/UX Designer)', 'ডিজাইন ও ক্রিয়েটিভ', 'ফুল-টাইম', '৳৩৫,০০০ - ৳৪৫,০০০', '১৫ জুন, ২০২৬', 'কোম্পানির প্রধান ওয়েব প্ল্যাটফর্ম ও মোবাইল অ্যাপ্লিকেশনের ইউজার ইন্টারফেস এবং মডার্ন ইউজার এক্সপেরিয়েন্স ডিজাইন করার জন্য একজন ক্রিয়েটিভ ডিজাইনার প্রয়োজন। ফিগমা, অ্যাডোবি ফটোশপ এবং প্রোটোটাইপিং এ পারদর্শী হতে হবে।')">
+                            ইউআই/ইউএক্স ডিজাইনার (UI/UX Designer) <i class="fa-solid fa-arrow-up-right-from-square text-xs ml-1 opacity-0 group-hover:opacity-100 text-blue-600 transition-all"></i>
+                        </h3>
+                        <p class="text-slate-500 text-sm line-clamp-2">ইউজার-ফ্রেন্ডলি এবং আধুনিক ইন্টারফেস তৈরিতে দক্ষ টিম মেম্বার খুঁজছি। মিনিমাল ডিজাইন সেন্স এবং ইউনিক লেআউট তৈরির মানসিকতা থাকতে হবে।</p>
+                    </div>
+                    <div class="flex sm:flex-col items-start sm:items-end justify-between sm:justify-center border-t sm:border-t-0 pt-4 sm:pt-0 border-slate-100 gap-2">
+                        <div class="text-left sm:text-right">
+                            <p class="text-[11px] text-slate-400">আবেদনের শেষ সময়</p>
+                            <p class="text-sm font-semibold text-red-600"><i class="fa-regular fa-clock mr-1"></i> ১৫ জুন, ২০২৬</p>
+                        </div>
+                        <button onclick="openApplyModal('ইউআই/ইউএক্স ডিজাইনার (UI/UX Designer)')" class="bg-blue-600 hover:bg-blue-700 text-white text-sm font-medium px-5 py-2.5 rounded-xl transition-all shadow-md shadow-blue-600/10">আবেদন করুন</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-white border border-slate-200/80 rounded-2xl p-6 transition-all duration-300 hover:border-blue-500/30 hover:shadow-xl custom-shadow group">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                    <div class="space-y-2 flex-1">
+                        <div class="flex items-center gap-2 flex-wrap">
+                            <span class="bg-amber-50 text-amber-700 text-xs font-semibold px-2.5 py-1 rounded-md">কাস্টমার সাপোর্ট</span>
+                            <span class="bg-blue-50 text-blue-700 text-xs font-semibold px-2.5 py-1 rounded-md">পার্ট-টাইম</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900 cursor-pointer hover:text-blue-600 transition-colors inline-block"
+                            onclick="openJobDetails('আইটি সাপোর্ট এক্সিকিউটিভ (IT Support)', 'কাস্টমার সাপোর্ট', 'পার্ট-টাইম', '৳১৫,০০০ - ৳২০,০০০', '১৮ জুন, ২০২৬', 'আমাদের গ্রাহকদের দ্রুত কারিগরি ও সফটওয়্যার সাপোর্ট প্রদানের জন্য একজন ডেডিকেটেড সাপোর্ট এডমিন প্রয়োজন। উইন্ডোজ/লিনাক্স অপারেটিং সিস্টেমের বেসিক ট্রাবলশুটিং এবং নেটওয়ার্কিং সম্পর্কিত প্রাথমিক জ্ঞান থাকা আবশ্যক।')">
+                            আইটি সাপোর্ট এক্সিকিউটিভ (IT Support) <i class="fa-solid fa-arrow-up-right-from-square text-xs ml-1 opacity-0 group-hover:opacity-100 text-blue-600 transition-all"></i>
+                        </h3>
+                        <p class="text-slate-500 text-sm line-clamp-2">পার্ট-টাইম শিফটে কাস্টমারদের সফটওয়্যার অপারেশনাল কাজের তথ্য দিয়ে সাহায্য করার মানসিকতাসম্পন্ন প্রার্থী আহ্বান করা হচ্ছে।</p>
+                    </div>
+                    <div class="flex sm:flex-col items-start sm:items-end justify-between sm:justify-center border-t sm:border-t-0 pt-4 sm:pt-0 border-slate-100 gap-2">
+                        <div class="text-left sm:text-right">
+                            <p class="text-[11px] text-slate-400">আবেদনের শেষ সময়</p>
+                            <p class="text-sm font-semibold text-red-600"><i class="fa-regular fa-clock mr-1"></i> ১৮ জুন, ২০২৬</p>
+                        </div>
+                        <button onclick="openApplyModal('আইটি সাপোর্ট এক্সিকিউটিভ (IT Support)')" class="bg-blue-600 hover:bg-blue-700 text-white text-sm font-medium px-5 py-2.5 rounded-xl transition-all shadow-md shadow-blue-600/10">আবেদন করুন</button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <div id="detailsModal" class="fixed inset-0 z-50 invisible flex items-center justify-center p-4 bg-slate-900/60 backdrop-blur-sm transition-all duration-300">
+        <div class="bg-white w-full max-w-2xl rounded-2xl shadow-2xl border border-slate-100 p-6 sm:p-8 relative scale-95 opacity-0 transition-all duration-300 inner-container overflow-y-auto max-h-[90vh]">
+            <button onclick="closeDetailsModal()" class="absolute top-5 right-5 text-slate-400 hover:text-slate-600 transition-colors">
+                <i class="fa-solid fa-xmark text-xl"></i>
+            </button>
+            <div id="jobDetailsContent">
+                </div>
+        </div>
+    </div>
+
+    <div id="applyModal" class="fixed inset-0 z-50 invisible flex items-center justify-center p-4 bg-slate-900/60 backdrop-blur-sm transition-all duration-300">
+        <div class="bg-white w-full max-w-lg rounded-2xl shadow-2xl border border-slate-100 p-6 sm:p-8 relative scale-95 opacity-0 transition-all duration-300 inner-container max-h-[90vh] overflow-y-auto">
+            <button onclick="closeApplyModal()" class="absolute top-5 right-5 text-slate-400 hover:text-slate-600 transition-colors">
+                <i class="fa-solid fa-xmark text-xl"></i>
+            </button>
+            
+            <div class="flex items-center gap-2 text-blue-600 font-bold mb-1">
+                <i class="fa-solid fa-paper-plane text-sm"></i>
+                <span>অনলাইন আবেদন ফরম</span>
+            </div>
+            <h3 id="formJobTitle" class="text-xl font-bold text-slate-900 mb-6">পদবী</h3>
+
+            <form id="applicationForm" onsubmit="submitForm(event)" class="space-y-4">
+                <div>
+                    <label class="block text-xs font-semibold text-slate-600 uppercase mb-1">আবেদনকারীর পূর্ণ নাম *</label>
+                    <input type="text" required class="w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-blue-600 focus:bg-white transition-all" placeholder="যেমন: মো: ইশতিয়াক ইসলাম">
+                </div>
+                <div>
+                    <label class="block text-xs font-semibold text-slate-600 uppercase mb-1">মোবাইল নম্বর *</label>
+                    <input type="tel" required class="w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-blue-600 focus:bg-white transition-all" placeholder="যেমন: 017XXXXXXXX">
+                </div>
+                <div>
+                    <label class="block text-xs font-semibold text-slate-600 uppercase mb-1">ইমেইল এড্রেস *</label>
+                    <input type="email" required class="w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-blue-600 focus:bg-white transition-all" placeholder="example@mail.com">
+                </div>
+                <div>
+                    <label class="block text-xs font-semibold text-slate-600 uppercase mb-1">সিভি আপলোড (PDF অথবা ছবি, সর্বোচ্চ 5MB) *</label>
+                    <div class="relative border-2 border-dashed border-slate-200 hover:border-blue-500 rounded-xl p-5 text-center cursor-pointer transition-colors bg-slate-50/50">
+                        <input type="file" id="cvFileInput" accept=".pdf,.jpg,.jpeg,.png" required onchange="handleFileValidation()" class="absolute inset-0 w-full h-full opacity-0 cursor-pointer">
+                        <div class="space-y-1">
+                            <i class="fa-solid fa-cloud-arrow-up text-slate-400 text-xl"></i>
+                            <p id="fileStatusText" class="text-xs text-slate-600 font-medium">ফাইল নির্বাচন করতে এখানে ক্লিক করুন</p>
+                            <p class="text-[10px] text-slate-400">সর্বোচ্চ ১টি ফাইল (PDF/JPG) আপলোড করা যাবে</p>
+                        </div>
+                    </div>
+                    <p id="fileErrorMessage" class="text-red-600 text-xs mt-1.5 hidden font-medium"></p>
+                </div>
+                
+                <div class="pt-2">
+                    <button type="submit" class="w-full bg-green-600 hover:bg-green-700 text-white font-semibold py-3.5 rounded-xl shadow-md shadow-green-600/10 transition-all">আবেদন জমা দিন (Submit)</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <div id="successModal" class="fixed inset-0 z-50 invisible flex items-center justify-center p-4 bg-slate-950/70 backdrop-blur-md transition-all duration-300">
+        <div class="bg-white w-full max-w-sm rounded-2xl shadow-2xl p-8 text-center scale-95 opacity-0 transition-all duration-300 inner-container">
+            <div class="w-16 h-16 bg-green-100 text-green-600 rounded-full flex items-center justify-center text-3xl mx-auto mb-4">
+                <i class="fa-solid fa-circle-check"></i>
+            </div>
+            <h3 class="text-xl font-bold text-slate-900 mb-2">সফলভাবে সাবমিট হয়েছে!</h3>
+            <p class="text-slate-500 text-sm leading-relaxed mb-6">Congratulations! Your application has been submitted. ডেটাবেজে সফলভাবে আপলোড সম্পন্ন হয়েছে এবং কোম্পানির অফিশিয়াল মেইলে নোটিফিকেশন পাঠানো হয়েছে।</p>
+            <button onclick="closeSuccessModal()" class="w-full bg-blue-600 hover:bg-blue-700 text-white font-semibold py-3 rounded-xl transition-all">ঠিক আছে</button>
+        </div>
+    </div>
+
+    <footer class="bg-slate-900 text-slate-300 border-t-4 border-blue-600 mt-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-start">
+                
+                <div class="md:col-span-5 space-y-4">
+                    <div class="flex items-center gap-2 text-white">
+                        <div class="w-8 h-8 rounded-lg bg-red-600 flex items-center justify-center">
+                            <i class="fa-solid fa-building text-white text-sm"></i>
+                        </div>
+                        <span class="text-xl font-bold tracking-tight">জেবিডিআইটি <span class="text-blue-500">(JBDIT)</span></span>
+                    </div>
+                    <p class="text-slate-400 text-sm leading-relaxed max-w-sm">আমরা টেকসই ও আধুনিক আইটি সリューション এবং দক্ষ জনবল তৈরি নিয়ে কাজ করছি। আমাদের নতুন সার্কুলারগুলো ব্যাকএন্ড (Supabase Database) থেকে সরাসরি নিয়ন্ত্রিত ও আপডেট করা হয়।</p>
+                    
+                    <div class="space-y-2.5 pt-2 text-sm">
+                        <div class="flex items-start gap-3">
+                            <i class="fa-solid fa-location-dot text-red-500 mt-1"></i>
+                            <p class="text-slate-300">হাই-টেক পার্ক, রাজশাহী, বাংলাদেশ।</p>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <i class="fa-solid fa-envelope text-blue-400"></i>
+                            <a href="mailto:info@jbdit.com.bd" class="hover:text-white transition-colors">info@jbdit.com.bd</a>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <i class="fa-solid fa-phone text-green-400"></i>
+                            <a href="tel:+8801700000000" class="hover:text-white transition-colors">+৮৮০ ১৭০০-০০০০০০</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="md:col-span-7 w-full h-full min-h-[220px]">
+                    <div class="w-full h-48 sm:h-56 rounded-xl overflow-hidden border border-slate-800 shadow-inner relative bg-slate-950">
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3634.3418579905917!2d88.6256956761168!3d24.371131764654316!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39fc6940dfd8792b%3A0x679c6563f637cb37!2sBangabandhu%20Sheikh%20Mujib%20Hi-Tech%20Park%2C%20Rajshahi!5e0!3m2!1sen!2sbd!4v1714400000000!5m2!1sen!2sbd" 
+                            class="absolute inset-0 w-full h-full border-0 grayscale opacity-80 hover:grayscale-0 hover:opacity-100 transition-all duration-300" 
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+                    <p class="text-slate-500 text-[11px] mt-2 text-right"><i class="fa-solid fa-map-marked-alt mr-1"></i> গুগল ম্যাপস এর মাধ্যমে আমাদের অবস্থান</p>
+                </div>
+
+            </div>
+
+            <div class="border-t border-slate-800 m
